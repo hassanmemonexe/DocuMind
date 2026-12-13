@@ -24,6 +24,7 @@ DocuMind/
 │   ├── rag.py                       Embeddings, FAISS retrieval, answer generation
 │   └── styles.css                   Interface styling
 ├── benchmark/                       Embedding model comparison (code, results, figures)
+├── docs/                            README diagrams
 ├── .streamlit/config.toml           Interface theme
 ├── Project_and_Benchmark_Report.pdf Design, evaluation and results
 ├── requirements.txt
@@ -34,31 +35,13 @@ DocuMind/
 
 ## App architecture
 
-```mermaid
-flowchart LR
-    U(["User"]) --> UI["Streamlit interface<br/>app.py"]
-    UI --> DOC["Document processing<br/>documents.py"]
-    DOC --> MID["MarkItDown"]
-    UI --> RAG["Retrieval and answering<br/>rag.py"]
-    RAG --> IDX[("FAISS indexes<br/>one per embedding model")]
-    RAG --> ST["sentence-transformers<br/>all-MiniLM-L6-v2"]
-    RAG --> OL["Ollama<br/>embeddinggemma-2:270m<br/>qwen2.5:1.5b"]
-```
+![DocuMind architecture](docs/architecture.png)
 
 Everything runs in one local process, plus the Ollama server. A question is embedded with the selected model, the six closest passages with cosine similarity of at least 0.30 are retrieved, and Qwen2.5 answers from them with citations.
 
 ## Document life cycle
 
-```mermaid
-stateDiagram-v2
-    [*] --> Uploaded: added in the sidebar
-    Uploaded --> Chunked: converted to Markdown, cleaned, split by heading
-    Chunked --> Cached: embedded once with both models
-    Cached --> Searchable: added to both FAISS indexes
-    note right of Searchable: answers questions with either model
-    Searchable --> Discarded: file removed
-    Discarded --> [*]
-```
+![Document life cycle](docs/life_cycle.png)
 
 A file is converted and embedded only once, when it is added. Removing it drops its cached chunks and vectors, and the indexes are reassembled without re-embedding the other files. Nothing is written to disk: documents, chunks and indexes exist only while the session is open.
 
