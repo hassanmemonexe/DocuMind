@@ -1,0 +1,6 @@
+streamlit>=1.67
+markitdown[pdf,docx,pptx]>=0.1.0
+sentence-transformers
+faiss-cpu
+numpy
+ollama

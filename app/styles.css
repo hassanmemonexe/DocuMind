@@ -1,0 +1,352 @@
+:root {
+    --beige: #F4ECE1;
+    --brown: #5C4033;
+    --white: #FFFFFF;
+    --black: #111111;
+}
+
+[data-testid="stDecoration"],
+[data-testid="stAppDeployButton"],
+[data-testid="stToolbarActions"],
+[data-testid="stMainMenu"],
+footer,
+#MainMenu {
+    display: none !important;
+}
+
+html,
+body,
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stHeader"],
+[data-testid="stBottom"],
+[data-testid="stBottom"] > div,
+[data-testid="stBottomBlockContainer"] {
+    background-color: var(--beige) !important;
+    color: var(--brown) !important;
+}
+
+svg path[fill="none"] {
+    fill: none !important;
+}
+
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div:first-child {
+    background-color: var(--beige) !important;
+    border-right: 1px solid var(--brown) !important;
+    color: var(--brown) !important;
+}
+
+[data-testid="collapsedControl"] button,
+[data-testid="collapsedControl"] button *,
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapseButton"] button *,
+[data-testid="stExpandSidebarButton"],
+[data-testid="stExpandSidebarButton"] *,
+[data-testid="stSidebarHeader"] button,
+[data-testid="stSidebarHeader"] button * {
+    color: var(--brown) !important;
+}
+
+[data-testid="collapsedControl"] svg,
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stExpandSidebarButton"] svg,
+[data-testid="stSidebarHeader"] button svg {
+    fill: var(--brown) !important;
+    color: var(--brown) !important;
+}
+
+[data-testid="collapsedControl"] button:hover,
+[data-testid="stSidebarCollapseButton"] button:hover,
+[data-testid="stExpandSidebarButton"]:hover,
+[data-testid="stSidebarHeader"] button:hover {
+    background-color: var(--white) !important;
+}
+
+.brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--black) !important;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--brown);
+    margin-bottom: 1rem;
+}
+
+.section-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--brown) !important;
+    margin: 0.25rem 0 0.45rem;
+}
+
+.notice,
+.source-card {
+    background-color: var(--white) !important;
+    border: 1px solid var(--brown) !important;
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem;
+    color: var(--brown) !important;
+    font-size: 0.9rem;
+}
+
+.source-card {
+    border-width: 0 0 0 3px !important;
+    border-radius: 4px;
+    margin-bottom: 0.55rem;
+}
+
+.source-meta {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--black) !important;
+    margin-bottom: 0.3rem;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: var(--white) !important;
+    border: 1px dashed var(--brown) !important;
+    border-radius: 8px !important;
+    color: var(--brown) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+    color: var(--brown) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] svg {
+    fill: var(--brown) !important;
+    color: var(--brown) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background-color: var(--beige) !important;
+    color: var(--brown) !important;
+    border: 1px solid var(--brown) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button:hover {
+    background-color: var(--black) !important;
+    color: var(--white) !important;
+    border-color: var(--black) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button:hover * {
+    color: var(--white) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button:hover svg {
+    fill: var(--white) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderFile"] > div:first-child {
+    background-color: var(--beige) !important;
+}
+
+[data-testid="stFileUploaderFile"] {
+    background-color: var(--beige) !important;
+    border: 1px solid var(--brown) !important;
+    border-radius: 6px !important;
+    padding: 0.25rem 0.5rem !important;
+    color: var(--brown) !important;
+}
+
+[data-testid="stFileUploaderFile"] * {
+    color: var(--brown) !important;
+}
+
+[data-testid="stFileUploaderFile"] svg {
+    fill: var(--brown) !important;
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    background-color: var(--white) !important;
+    color: var(--brown) !important;
+    border: 1px solid var(--brown) !important;
+}
+
+[data-testid="stSidebar"] .stButton > button * {
+    color: inherit !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: var(--black) !important;
+    color: var(--white) !important;
+    border-color: var(--black) !important;
+}
+
+[data-testid="stProgress"] > div > div {
+    background-color: var(--white) !important;
+    border: 1px solid var(--brown) !important;
+}
+
+[data-testid="stProgress"] > div > div > div > div {
+    background-color: var(--brown) !important;
+}
+
+.st-key-chat_bar [data-testid="stForm"] {
+    background-color: var(--white) !important;
+    border: 1px solid var(--brown) !important;
+    border-radius: 12px !important;
+    padding: 0.6rem 0.75rem 0.5rem !important;
+}
+
+.st-key-chat_bar [data-testid="stForm"]:focus-within {
+    border-color: var(--black) !important;
+}
+
+.st-key-chat_bar [data-testid="stTextInputRootElement"],
+.st-key-chat_bar [data-baseweb="input"],
+.st-key-chat_bar [data-baseweb="base-input"] {
+    background-color: var(--white) !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.st-key-chat_bar input {
+    background-color: var(--white) !important;
+    color: var(--brown) !important;
+    -webkit-text-fill-color: var(--brown) !important;
+    caret-color: var(--black) !important;
+}
+
+.st-key-chat_bar input::placeholder {
+    color: var(--brown) !important;
+    -webkit-text-fill-color: var(--brown) !important;
+    opacity: 0.65 !important;
+}
+
+.st-key-chat_bar [data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    background-color: var(--beige) !important;
+    border: 1px solid var(--brown) !important;
+    color: var(--brown) !important;
+}
+
+.st-key-chat_bar [data-testid="stSelectbox"] [data-baseweb="select"] > div > div {
+    background-color: var(--beige) !important;
+}
+
+.st-key-chat_bar [data-testid="stSelectbox"] * {
+    color: var(--brown) !important;
+}
+
+.st-key-chat_bar [data-testid="stSelectbox"] svg {
+    fill: var(--brown) !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="popover"] > div,
+[data-baseweb="popover"] ul,
+[data-baseweb="popover"] li {
+    background-color: var(--white) !important;
+    border-color: var(--brown) !important;
+    color: var(--brown) !important;
+}
+
+[data-baseweb="popover"] li:hover,
+[data-baseweb="popover"] li[aria-selected="true"] {
+    background-color: var(--beige) !important;
+    color: var(--black) !important;
+}
+
+.st-key-chat_bar [data-testid="stFormSubmitButton"] button {
+    background-color: var(--black) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--black) !important;
+}
+
+.st-key-chat_bar [data-testid="stFormSubmitButton"] button * {
+    color: var(--white) !important;
+}
+
+.st-key-chat_bar [data-testid="stFormSubmitButton"] button:hover {
+    background-color: var(--brown) !important;
+    border-color: var(--brown) !important;
+}
+
+[data-testid="stChatMessage"] {
+    background-color: var(--white) !important;
+    border: 1px solid var(--brown) !important;
+    border-radius: 10px !important;
+    padding: 0.9rem 1rem !important;
+    color: var(--brown) !important;
+}
+
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] li,
+[data-testid="stChatMessage"] span,
+[data-testid="stChatMessage"] h1,
+[data-testid="stChatMessage"] h2,
+[data-testid="stChatMessage"] h3 {
+    color: var(--brown) !important;
+}
+
+[data-testid="stChatMessage"] strong,
+[data-testid="stChatMessage"] a {
+    color: var(--black) !important;
+}
+
+[data-testid="stChatMessage"] code,
+[data-testid="stChatMessage"] pre {
+    background-color: var(--beige) !important;
+    color: var(--brown) !important;
+    border: 1px solid var(--brown) !important;
+}
+
+[data-testid="stChatMessage"] table {
+    border-collapse: collapse;
+    width: 100%;
+    color: var(--brown) !important;
+}
+
+[data-testid="stChatMessage"] th {
+    background-color: var(--beige) !important;
+    color: var(--black) !important;
+    border: 1px solid var(--brown) !important;
+    padding: 0.4rem 0.6rem;
+}
+
+[data-testid="stChatMessage"] td {
+    background-color: var(--white) !important;
+    color: var(--brown) !important;
+    border: 1px solid var(--brown) !important;
+    padding: 0.4rem 0.6rem;
+}
+
+[data-testid="stChatMessageAvatarUser"] {
+    background-color: var(--black) !important;
+    color: var(--white) !important;
+}
+
+[data-testid="stChatMessageAvatarAssistant"] {
+    background-color: var(--brown) !important;
+    color: var(--white) !important;
+}
+
+[data-testid="stChatMessage"] [data-testid="stChatMessageAvatarUser"] *,
+[data-testid="stChatMessage"] [data-testid="stChatMessageAvatarAssistant"] * {
+    color: var(--white) !important;
+}
+
+[data-testid="stChatMessage"] [data-testid="stChatMessageAvatarUser"] svg,
+[data-testid="stChatMessage"] [data-testid="stChatMessageAvatarAssistant"] svg {
+    fill: var(--white) !important;
+    color: var(--white) !important;
+}
+
+[data-testid="stExpander"] {
+    background-color: var(--beige) !important;
+    border: 1px solid var(--brown) !important;
+    border-radius: 8px !important;
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary * {
+    color: var(--brown) !important;
+}
+
+[data-testid="stExpander"] summary svg {
+    fill: var(--brown) !important;
+}
